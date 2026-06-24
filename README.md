@@ -4,7 +4,7 @@
 
 I build distributed backend systems and production ML/LLM pipelines — from infrastructure-as-code to model deployment. I care about systems that are correct, observable, and boring in the best way.
 
-📫 Reach me: [LinkedIn](#https://www.linkedin.com/in/orlinesorel/) 
+📫 Reach me: [[LinkedIn](https://www.linkedin.com/in/orlinesorel/)]
 
 
 ---
