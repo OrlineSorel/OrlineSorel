@@ -32,13 +32,4 @@ I build distributed backend systems and production ML/LLM pipelines — from inf
 
 
 
----
-
-## 📊 GitHub Stats
-
-![Orline's GitHub stats](https://github-readme-stats.vercel.app/api?username=OrlineSorel&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=OrlineSorel&layout=compact&hide_border=true)
-
----
-
 *Open to Senior/Staff Software Engineer and Lead Data Scientist / ML Engineer roles.*
