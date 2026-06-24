@@ -30,7 +30,7 @@ I build distributed backend systems and production ML/LLM pipelines — from inf
 | [**taxi-demand-forecasting**](https://github.com/OrlineSorel/taxi-demand-forecasting) | A time-series forecasting model predicting taxi demand to support operational planning. |
 | [**churn-prediction-pipeline**](https://github.com/OrlineSorel/churn-prediction-pipeline) | An end-to-end ML pipeline for predicting customer churn, from feature engineering to model deployment. |
 
-*(Swap these one-liners for your real results/metrics — e.g. throughput numbers, accuracy/AUC, latency improvements — once you have them documented in each repo.)*
+
 
 ---
 
